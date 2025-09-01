@@ -1,0 +1,160 @@
+[[mxml]]
+arch = "aarch64"
+git-tree-sha1 = "5e4d4bc0b35cd75c6e6b24a59fd6dd7d3565018b"
+os = "macos"
+
+    [[mxml.download]]
+    sha256 = "d4cdf148d125dd8364ae92a0a4a349f436d529afe004905ec29b8eb51da102a1"
+    url = "https://github.com/JuliaBinaryWrappers/mxml_jll.jl/releases/download/mxml-v4.0.4+0/mxml.v4.0.4.aarch64-apple-darwin.tar.gz"
+[[mxml]]
+arch = "aarch64"
+git-tree-sha1 = "58753f263e6fef36491663d67eca2d91f6924195"
+libc = "glibc"
+os = "linux"
+
+    [[mxml.download]]
+    sha256 = "a3677ae23cfc523743381682dd63d8a952bd7aac86381fa766516032361a496a"
+    url = "https://github.com/JuliaBinaryWrappers/mxml_jll.jl/releases/download/mxml-v4.0.4+0/mxml.v4.0.4.aarch64-linux-gnu.tar.gz"
+[[mxml]]
+arch = "aarch64"
+git-tree-sha1 = "c4236e7dfc8eb9167be268dfd5e39a4c9ef81090"
+libc = "musl"
+os = "linux"
+
+    [[mxml.download]]
+    sha256 = "3100a632ed50760d9a69cab025f132dcde38fd181c81bcbc9d0a5df34e869d38"
+    url = "https://github.com/JuliaBinaryWrappers/mxml_jll.jl/releases/download/mxml-v4.0.4+0/mxml.v4.0.4.aarch64-linux-musl.tar.gz"
+[[mxml]]
+arch = "aarch64"
+git-tree-sha1 = "f73b6d003db6702c06134e31f2253a8a029349e2"
+os = "freebsd"
+
+    [[mxml.download]]
+    sha256 = "8e691febf0d339efb04315dcb55124bd9b82aaaf2eb4f84394fb4d301bc1f55b"
+    url = "https://github.com/JuliaBinaryWrappers/mxml_jll.jl/releases/download/mxml-v4.0.4+0/mxml.v4.0.4.aarch64-unknown-freebsd.tar.gz"
+[[mxml]]
+arch = "armv6l"
+call_abi = "eabihf"
+git-tree-sha1 = "670184b03aa0073889e211cbbc0c1490e804581a"
+libc = "glibc"
+os = "linux"
+
+    [[mxml.download]]
+    sha256 = "b432ae49f97a614dd9a0819b30a5a600aa1c3b296229908039ac1abdb9a2a65d"
+    url = "https://github.com/JuliaBinaryWrappers/mxml_jll.jl/releases/download/mxml-v4.0.4+0/mxml.v4.0.4.armv6l-linux-gnueabihf.tar.gz"
+[[mxml]]
+arch = "armv6l"
+call_abi = "eabihf"
+git-tree-sha1 = "6d049cff0797eb092a581ae3b005e44454b058e4"
+libc = "musl"
+os = "linux"
+
+    [[mxml.download]]
+    sha256 = "bf699babc51e6ee6c24e1599eeb7b884070521a797c3fde3202b9b5f0be07cd3"
+    url = "https://github.com/JuliaBinaryWrappers/mxml_jll.jl/releases/download/mxml-v4.0.4+0/mxml.v4.0.4.armv6l-linux-musleabihf.tar.gz"
+[[mxml]]
+arch = "armv7l"
+call_abi = "eabihf"
+git-tree-sha1 = "a444d26b38c4d55d6db17629a859cd65a6ebced9"
+libc = "glibc"
+os = "linux"
+
+    [[mxml.download]]
+    sha256 = "4e5fb57bb1cbc97ca491fe011dd282a8b1f9058ddc7009eea5e3e1f8a022a576"
+    url = "https://github.com/JuliaBinaryWrappers/mxml_jll.jl/releases/download/mxml-v4.0.4+0/mxml.v4.0.4.armv7l-linux-gnueabihf.tar.gz"
+[[mxml]]
+arch = "armv7l"
+call_abi = "eabihf"
+git-tree-sha1 = "79bfecf6379a3a5a5c2ec521b28c3dc8d0c6d3da"
+libc = "musl"
+os = "linux"
+
+    [[mxml.download]]
+    sha256 = "3d721b4449d6c26ae626c73e5c778f3869501ccdcd885d70553e50e7a5391214"
+    url = "https://github.com/JuliaBinaryWrappers/mxml_jll.jl/releases/download/mxml-v4.0.4+0/mxml.v4.0.4.armv7l-linux-musleabihf.tar.gz"
+[[mxml]]
+arch = "i686"
+git-tree-sha1 = "40cce10dfe6c460fffe9885b0153ad4f36500ce9"
+libc = "glibc"
+os = "linux"
+
+    [[mxml.download]]
+    sha256 = "5b2b7c61172e79d8b54ca906dba088ff4f5697aa93ac32251441110be2d8deb9"
+    url = "https://github.com/JuliaBinaryWrappers/mxml_jll.jl/releases/download/mxml-v4.0.4+0/mxml.v4.0.4.i686-linux-gnu.tar.gz"
+[[mxml]]
+arch = "i686"
+git-tree-sha1 = "eed5173cad606f98b8c3885ae654de6922cfc1c2"
+libc = "musl"
+os = "linux"
+
+    [[mxml.download]]
+    sha256 = "09371ce6fce159a0224a9a5d2d2dbed43b91d935c51503d775ac1163cbf2f729"
+    url = "https://github.com/JuliaBinaryWrappers/mxml_jll.jl/releases/download/mxml-v4.0.4+0/mxml.v4.0.4.i686-linux-musl.tar.gz"
+[[mxml]]
+arch = "i686"
+git-tree-sha1 = "945b41358398dcdcd7c9e0c448bd78228de1d08a"
+os = "windows"
+
+    [[mxml.download]]
+    sha256 = "687dbe1144916c836f15152a268041a4cfeae45cdedb6a8bc001d733a31282ed"
+    url = "https://github.com/JuliaBinaryWrappers/mxml_jll.jl/releases/download/mxml-v4.0.4+0/mxml.v4.0.4.i686-w64-mingw32.tar.gz"
+[[mxml]]
+arch = "powerpc64le"
+git-tree-sha1 = "18a2431b6a1aacf07ef7c55b5073da5b0ed3f4e9"
+libc = "glibc"
+os = "linux"
+
+    [[mxml.download]]
+    sha256 = "90d53dcb9e3babcdd1f369829aa213d1a2ccde40fb667b8c03def0e5ecde7ac5"
+    url = "https://github.com/JuliaBinaryWrappers/mxml_jll.jl/releases/download/mxml-v4.0.4+0/mxml.v4.0.4.powerpc64le-linux-gnu.tar.gz"
+[[mxml]]
+arch = "riscv64"
+git-tree-sha1 = "689345b1d8e46a7a1efc336a4de1015b9bbd7da9"
+libc = "glibc"
+os = "linux"
+
+    [[mxml.download]]
+    sha256 = "f7c82db718b3204fe7fea45fa59ed9b91f6ae7da81eb924b4804e21066bf5733"
+    url = "https://github.com/JuliaBinaryWrappers/mxml_jll.jl/releases/download/mxml-v4.0.4+0/mxml.v4.0.4.riscv64-linux-gnu.tar.gz"
+[[mxml]]
+arch = "x86_64"
+git-tree-sha1 = "93bc2214821c06e4686cbdc1e8c357a6f26dc735"
+os = "macos"
+
+    [[mxml.download]]
+    sha256 = "69fd52f93698e193128b4546f924bcf918ba75778f47210fbe7b79773b08f7f6"
+    url = "https://github.com/JuliaBinaryWrappers/mxml_jll.jl/releases/download/mxml-v4.0.4+0/mxml.v4.0.4.x86_64-apple-darwin.tar.gz"
+[[mxml]]
+arch = "x86_64"
+git-tree-sha1 = "e2cc1186d0a613ca28eaa30fc017732090452139"
+libc = "glibc"
+os = "linux"
+
+    [[mxml.download]]
+    sha256 = "84610ba122cc3b90910567d5ac4c9d766ce4c9eb085d7609704ca760e0f839bc"
+    url = "https://github.com/JuliaBinaryWrappers/mxml_jll.jl/releases/download/mxml-v4.0.4+0/mxml.v4.0.4.x86_64-linux-gnu.tar.gz"
+[[mxml]]
+arch = "x86_64"
+git-tree-sha1 = "ac0805155973a014d691c3c1da7f24cb0ed4abca"
+libc = "musl"
+os = "linux"
+
+    [[mxml.download]]
+    sha256 = "b4fa6022339dc1219c75d73d880652b6334eabfff8699d41438d7d27144df245"
+    url = "https://github.com/JuliaBinaryWrappers/mxml_jll.jl/releases/download/mxml-v4.0.4+0/mxml.v4.0.4.x86_64-linux-musl.tar.gz"
+[[mxml]]
+arch = "x86_64"
+git-tree-sha1 = "a1e24069f9258a916c55a9ed266242485575b180"
+os = "freebsd"
+
+    [[mxml.download]]
+    sha256 = "fc057eb4ea8f02c8dd4e54b3f1f4dd0e7aed89f6a1d2cbc8924ade82413a6295"
+    url = "https://github.com/JuliaBinaryWrappers/mxml_jll.jl/releases/download/mxml-v4.0.4+0/mxml.v4.0.4.x86_64-unknown-freebsd.tar.gz"
+[[mxml]]
+arch = "x86_64"
+git-tree-sha1 = "bb6d70e7f8fa0763709e98c613b0511f605a7409"
+os = "windows"
+
+    [[mxml.download]]
+    sha256 = "5453f13978ca667f0970537d1e8d7f61e3ed28501ca2f84043ac7e26055f9561"
+    url = "https://github.com/JuliaBinaryWrappers/mxml_jll.jl/releases/download/mxml-v4.0.4+0/mxml.v4.0.4.x86_64-w64-mingw32.tar.gz"
